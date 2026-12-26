@@ -1,0 +1,27 @@
+{
+  "name": "レンラクブン｜保護者へのお知らせ文",
+  "short_name": "レンラクブン",
+  "description": "行事のお知らせ・お願い・お礼・欠席連絡への返信などの型に、日時や場所を入れるだけで保護者向けの文書ができます。曜日のまちがいや言い回しを自動でチェック。データは端末の中だけ。",
+  "id": "/renraku-bun/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#d6458e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
